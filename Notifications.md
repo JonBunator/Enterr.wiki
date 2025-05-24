@@ -3,7 +3,7 @@ Notifications can be used to send messages to third-party applications. Enterr u
 # 1. Navigate to the Settings
 <img src="https://github.com/user-attachments/assets/e253026d-d364-4847-8074-56fee2974429" width="700"/>
 
-# 2. Create a New Notification
+# 2. Create a new Notification
 <img src="https://github.com/user-attachments/assets/58cc95e8-5519-4a56-81b7-36c0c53cc49c" width="500"/>
 
 This setup will send a notification to Discord whenever a website login fails. The variable `{WEBSITE_NAME}` will be automatically replaced with the website’s name. When you click the `TEST NOTIFICATION` button, you should receive the following message on Discord:
