@@ -20,26 +20,26 @@ docker exec -it NOTED_ID /bin/bash
 # 2. Run the user management script
 ### Create a user
 ```bash
-python /app/backend/src/user_management.py create_user <USERNAME> <PASSWORD>
+/app/backend/venv/bin/python /app/backend/src/user_management.py create_user <USERNAME> <PASSWORD>
 ```
 ```bash
-python /app/backend/src/user_management.py create_user my_username 123456
+/app/backend/venv/bin/python /app/backend/src/user_management.py create_user my_username 123456
 ```
 
 ### Delete a user
 ```bash
-python /app/backend/src/user_management.py delete_user <USERNAME>
+/app/backend/venv/bin/python /app/backend/src/user_management.py delete_user <USERNAME>
 ```
 ```bash
-python /app/backend/src/user_management.py delete_user my_username
+/app/backend/venv/bin/python /app/backend/src/user_management.py delete_user my_username
 ```
 
 ### Set a different password
 ```bash
-python /app/backend/src/user_management.py set_password <USERNAME> <NEW_PASSWORD>
+/app/backend/venv/bin/python /app/backend/src/user_management.py set_password <USERNAME> <NEW_PASSWORD>
 ```
 ```bash
-python /app/backend/src/user_management.py set_password my_username 456789
+/app/backend/venv/bin/python /app/backend/src/user_management.py set_password my_username 456789
 ```
 
 
