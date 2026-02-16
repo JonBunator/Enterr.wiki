@@ -170,6 +170,6 @@ clickSubmitButton("//button[text()='Sign In']")
 ```
 fillUsername()
 fillPassword()
-fillText("//input[@id='account-id']", "12345")
+fillText("//input[@id='pin']", "12345")
 clickSubmitButton()
 ```
